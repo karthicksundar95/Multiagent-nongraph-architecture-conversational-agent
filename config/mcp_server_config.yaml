@@ -1,0 +1,21 @@
+mcp_servers:
+  - id: math
+    script: mcp_server_1.py
+    cwd: /Users/karthicksundar/Documents/learnings/EAG V2/Project10/mcp_servers
+    description: "Most used Math tools, including special string-int conversions, fibonacci, image processing, and mathematical operations"
+    capabilities: ["add", "subtract", "multiply", "divide", "power", "cbrt", "factorial", "remainder", "sin", "cos", "tan", "mine", "create_thumbnail", "strings_to_chars_to_int", "int_list_to_exponential_sum", "fibonacci_numbers"]
+  - id: documents
+    script: mcp_server_2.py
+    cwd: /Users/karthicksundar/Documents/learnings/EAG V2/Project10/mcp_servers
+    description: "Load, search and extract within webpages, local PDFs or other documents. Web and document specialist with RAG capabilities"
+    capabilities: ["search_stored_documents_rag", "convert_webpage_url_into_markdown", "extract_pdf"]
+  - id: websearch
+    script: mcp_server_3.py
+    cwd: /Users/karthicksundar/Documents/learnings/EAG V2/Project10/mcp_servers
+    description: "Webtools to search internet for queries and fetch content for a specific web page"
+    capabilities: ["duckduckgo_search_results", "download_raw_html_from_url"]
+  - id: mixed
+    script: mcp_server_4.py
+    cwd: /Users/karthicksundar/Documents/learnings/EAG V2/Project10/mcp_servers
+    description: "Mixed tools including basic math operations, string conversions, and exponential calculations"
+    capabilities: ["add", "subtract", "multiply", "no_input", "int_list_to_exponential_sum", "strings_to_chars_to_int"]
