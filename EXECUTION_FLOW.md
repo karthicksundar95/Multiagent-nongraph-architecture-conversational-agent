@@ -312,7 +312,7 @@ flowchart TD
     FinalEval -->|Yes| EvalDocRAG[📊 Evaluate Document RAG<br/>Correctness, Relevance, Completeness]
     FinalEval -->|No| End([✅ Continue])
     
-    EvalDocRAG --> CombineRAG[📊 Combine RAG Scores<br/>avg(memory_rag, document_rag)]
+    EvalDocRAG --> CombineRAG["📊 Combine RAG Scores<br/>Average of Memory and Document RAG"]
     
     CombineRAG --> PassToEval[📊 Pass to LLM Judge<br/>Include in Evaluation]
     
